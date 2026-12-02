@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors | Yogesh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <main class="game-container">
+
+        <header class="game-header">
+            <a href="index.html" class="back-link">← Back</a>
+            <h2>YOGESH<span>.</span></h2>
+            <span class="game-label">MINI GAME</span>
+        </header>
+
+        <section class="game-content">
+
+            <p class="tag">LET'S PLAY</p>
+            <h1>Rock Paper <span>Scissors</span></h1>
+            <p class="subtitle">
+                Choose your move and challenge the computer!
+            </p>
+
+            <!-- Scoreboard -->
+            <div class="scoreboard">
+                <div class="score-box">
+                    <span>YOU</span>
+                    <strong id="player-score">0</strong>
+                </div>
+
+                <div class="score-divider">VS</div>
+
+                <div class="score-box">
+                    <span>COMPUTER</span>
+                    <strong id="computer-score">0</strong>
+                </div>
+            </div>
+
+            <!-- Game Arena -->
+            <div class="arena">
+                <div class="player-area">
+                    <div class="choice-circle" id="player-choice">
+                        ❔
+                    </div>
+                    <h3>You</h3>
+                </div>
+
+                <div class="versus">VS</div>
+
+                <div class="player-area">
+                    <div class="choice-circle" id="computer-choice">
+                        ❔
+                    </div>
+                    <h3>Computer</h3>
+                </div>
+            </div>
+
+            <!-- Result -->
+            <div class="result-box" id="result">
+                Choose your move to start!
+            </div>
+
+            <!-- Choices -->
+            <p class="choose-heading">MAKE YOUR MOVE</p>
+
+            <div class="choices">
+                <button class="choice-btn" data-choice="rock">
+                    <span>✊</span>
+                    <small>Rock</small>
+                </button>
+
+                <button class="choice-btn" data-choice="paper">
+                    <span>✋</span>
+                    <small>Paper</small>
+                </button>
+
+                <button class="choice-btn" data-choice="scissors">
+                    <span>✌️</span>
+                    <small>Scissors</small>
+                </button>
+            </div>
+
+            <button id="reset-btn" class="reset-btn">
+                ↻ Reset Game
+            </button>
+
+        </section>
+
+        <footer>
+            Designed & Developed by
+            <span>Yogesh Kunvar Pal</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

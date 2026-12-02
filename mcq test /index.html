@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCQ Test | Yogesh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="quiz-container">
+
+        <header class="quiz-header">
+            <a href="index.html" class="back-link">← Back</a>
+            <div class="brand">YOGESH<span>.</span></div>
+            <div class="quiz-label">MCQ TEST</div>
+        </header>
+
+        <!-- Start Screen -->
+        <section id="start-screen" class="screen">
+            <div class="hero-icon">🧠</div>
+            <p class="tag">TEST YOUR KNOWLEDGE</p>
+            <h1>Ready to <span>Challenge</span> Yourself?</h1>
+            <p class="description">
+                Test your knowledge with multiple-choice questions.
+                Complete the quiz and check your score.
+            </p>
+
+            <div class="quiz-info">
+                <div class="info-box">
+                    <strong id="total-questions">10</strong>
+                    <span>Questions</span>
+                </div>
+                <div class="info-box">
+                    <strong>15 Sec</strong>
+                    <span>Per Question</span>
+                </div>
+                <div class="info-box">
+                    <strong>10</strong>
+                    <span>Total Marks</span>
+                </div>
+            </div>
+
+            <button id="start-btn" class="primary-btn">
+                Start Test →
+            </button>
+        </section>
+
+        <!-- Quiz Screen -->
+        <section id="quiz-screen" class="screen hidden">
+
+            <div class="quiz-top">
+                <span id="question-count">Question 1 of 10</span>
+                <div class="timer">
+                    ⏱ <span id="time">15</span>s
+                </div>
+            </div>
+
+            <div class="progress-track">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+
+            <div class="question-card">
+                <p class="question-number">YOUR QUESTION</p>
+                <h2 id="question">Question will appear here</h2>
+
+                <div id="options" class="options"></div>
+            </div>
+
+            <div class="quiz-bottom">
+                <button id="next-btn" class="primary-btn" disabled>
+                    Next Question →
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Result Screen -->
+        <section id="result-screen" class="screen hidden">
+
+            <div class="result-icon">🏆</div>
+            <p class="tag">TEST COMPLETED</p>
+            <h1>Your <span>Result</span></h1>
+            <p id="result-message" class="description">
+                Great job! Here is your result.
+            </p>
+
+            <div class="score-circle">
+                <strong id="score">0/10</strong>
+                <span>Your Score</span>
+            </div>
+
+            <div class="result-stats">
+                <div class="result-box">
+                    <strong id="correct">0</strong>
+                    <span>Correct</span>
+                </div>
+                <div class="result-box">
+                    <strong id="wrong">0</strong>
+                    <span>Wrong</span>
+                </div>
+                <div class="result-box">
+                    <strong id="percentage">0%</strong>
+                    <span>Percentage</span>
+                </div>
+            </div>
+
+            <button id="restart-btn" class="primary-btn">
+                Try Again ↻
+            </button>
+
+            <a href="index.html" class="home-link">
+                Back to Home
+            </a>
+
+        </section>
+
+        <footer>
+            Designed & Developed by <span>Yogesh Kunvar Pal</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

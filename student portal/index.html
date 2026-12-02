@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Productivity Portal | Yogesh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">STUDY<span>.</span></div>
+
+            <p class="menu-label">MENU</p>
+
+            <nav>
+                <a href="#dashboard" class="nav-link active">▦ Dashboard</a>
+                <a href="#tasks" class="nav-link">✓ My Tasks</a>
+                <a href="#focus" class="nav-link">◷ Focus Timer</a>
+                <a href="#notes" class="nav-link">▤ Quick Notes</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-avatar">Y</div>
+                <div>
+                    <strong>Yogesh</strong>
+                    <small>Student</small>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" id="dashboard">
+
+            <header class="topbar">
+                <div>
+                    <p class="welcome">WELCOME BACK 👋</p>
+                    <h1>Student Dashboard</h1>
+                    <p class="date" id="current-date"></p>
+                </div>
+
+                <div class="top-profile">Y</div>
+            </header>
+
+            <!-- Statistics -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon purple">✓</div>
+                    <p>Total Tasks</p>
+                    <h2 id="total-tasks">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">★</div>
+                    <p>Completed</p>
+                    <h2 id="completed-tasks">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">◷</div>
+                    <p>Pending</p>
+                    <h2 id="pending-tasks">0</h2>
+                </div>
+            </section>
+
+            <!-- Progress -->
+            <section class="panel progress-panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="section-tag">YOUR PERFORMANCE</p>
+                        <h2>Daily Progress</h2>
+                    </div>
+                    <strong id="progress-percent">0%</strong>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+
+                <p class="muted" id="progress-message">
+                    Start completing tasks to track your progress.
+                </p>
+            </section>
+
+            <!-- Tasks -->
+            <section class="panel tasks-panel" id="tasks">
+                <div class="panel-heading">
+                    <div>
+                        <p class="section-tag">STAY ORGANIZED</p>
+                        <h2>My Tasks</h2>
+                    </div>
+                    <span class="task-count" id="task-count">0 Tasks</span>
+                </div>
+
+                <form id="task-form" class="task-form">
+                    <input
+                        type="text"
+                        id="task-input"
+                        placeholder="Enter your task..."
+                        maxlength="100"
+                        required
+                    >
+
+                    <select id="task-priority">
+                        <option value="Normal">Normal</option>
+                        <option value="High">High</option>
+                        <option value="Low">Low</option>
+                    </select>
+
+                    <button type="submit" class="primary-btn">
+                        + Add Task
+                    </button>
+                </form>
+
+                <div id="task-list" class="task-list">
+                    <p class="empty-state">No tasks yet. Add your first task!</p>
+                </div>
+            </section>
+
+            <!-- Focus Timer -->
+            <section class="panel focus-panel" id="focus">
+                <p class="section-tag">STUDY SMARTER</p>
+                <h2>Focus Timer</h2>
+                <p class="muted">Stay focused with a Pomodoro study session.</p>
+
+                <div class="timer-circle">
+                    <div>
+                        <strong id="timer-display">25:00</strong>
+                        <span id="timer-status">Ready to focus</span>
+                    </div>
+                </div>
+
+                <div class="timer-buttons">
+                    <button id="start-timer" class="primary-btn">Start</button>
+                    <button id="pause-timer" class="secondary-btn">Pause</button>
+                    <button id="reset-timer" class="secondary-btn">Reset</button>
+                </div>
+
+                <p class="timer-hint">25 minutes focus session</p>
+            </section>
+
+            <!-- Quick Notes -->
+            <section class="panel notes-panel" id="notes">
+                <div class="panel-heading">
+                    <div>
+                        <p class="section-tag">SAVE YOUR IDEAS</p>
+                        <h2>Quick Notes</h2>
+                    </div>
+                    <span class="save-status" id="save-status">Auto-save ON</span>
+                </div>
+
+                <textarea
+                    id="notes-area"
+                    placeholder="Write your study notes, ideas or reminders here..."
+                ></textarea>
+
+                <p class="muted">Your notes are automatically saved in this browser.</p>
+            </section>
+
+            <footer>
+                Built with ❤️ by <span>Yogesh Kunvar Pal</span>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

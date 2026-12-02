@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe | Yogesh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <main class="game-container">
+
+        <header class="game-header">
+            <a href="index.html" class="back-link">← Back</a>
+            <h2>YOGESH<span>.</span></h2>
+            <span class="game-label">MINI GAME</span>
+        </header>
+
+        <section class="game-content">
+
+            <p class="tag">TWO PLAYER GAME</p>
+            <h1>Tic Tac <span>Toe</span></h1>
+            <p class="subtitle">
+                Challenge your friend and get three marks in a row!
+            </p>
+
+            <!-- Scoreboard -->
+            <div class="scoreboard">
+
+                <div class="score-card player-x">
+                    <span>PLAYER X</span>
+                    <strong id="score-x">0</strong>
+                </div>
+
+                <div class="score-card draws">
+                    <span>DRAWS</span>
+                    <strong id="score-draw">0</strong>
+                </div>
+
+                <div class="score-card player-o">
+                    <span>PLAYER O</span>
+                    <strong id="score-o">0</strong>
+                </div>
+
+            </div>
+
+            <!-- Current Turn -->
+            <div class="turn-box" id="turn-box">
+                <span id="turn-indicator">PLAYER X'S TURN</span>
+            </div>
+
+            <!-- Game Board -->
+            <div class="game-board" id="game-board">
+
+                <button class="cell" data-index="0"></button>
+                <button class="cell" data-index="1"></button>
+                <button class="cell" data-index="2"></button>
+
+                <button class="cell" data-index="3"></button>
+                <button class="cell" data-index="4"></button>
+                <button class="cell" data-index="5"></button>
+
+                <button class="cell" data-index="6"></button>
+                <button class="cell" data-index="7"></button>
+                <button class="cell" data-index="8"></button>
+
+            </div>
+
+            <!-- Game Result -->
+            <div class="result-message" id="result-message">
+                Player X starts the game!
+            </div>
+
+            <!-- Buttons -->
+            <div class="game-buttons">
+                <button id="restart-btn" class="primary-btn">
+                    ↻ Restart Round
+                </button>
+
+                <button id="reset-score-btn" class="secondary-btn">
+                    Reset Score
+                </button>
+            </div>
+
+        </section>
+
+        <footer>
+            Designed & Developed by
+            <span>Yogesh Kunvar Pal</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
